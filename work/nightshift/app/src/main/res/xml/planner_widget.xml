@@ -1,0 +1,7 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="230dp" android:minHeight="120dp"
+    android:minResizeWidth="150dp" android:minResizeHeight="90dp"
+    android:initialLayout="@layout/planner_widget" android:updatePeriodMillis="1800000"
+    android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"
+    android:configure="com.nightshift.planner.WidgetConfiguration"
+    android:widgetFeatures="reconfigurable" />

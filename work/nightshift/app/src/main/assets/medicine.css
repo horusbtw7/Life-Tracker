@@ -1,0 +1,54 @@
+.evt-medicine { background: #f5e5da; color: #8c533d; }
+.med-intro { align-items: center; }
+.med-intro .primary { flex-shrink: 0; }
+.med-no-doses { padding: 18px 15px; color: var(--soft); font-size: 14px; }
+.med-info { min-width: 0; grid-template-columns: minmax(0,1fr); }
+.med-info .med-history { padding: 0; min-width: 0; }
+.med-log-row { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0; }
+.med-log-row small { display:block; color:var(--soft); margin-top:3px; }
+.med-dose-detail { display: flex; align-items: center; gap: 12px; padding: 6px 0; }
+.med-dose-detail strong { display: block; font-size: 19px; margin-bottom: 5px; }
+.med-row-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.med-row-footer .addlink { white-space: nowrap; }
+.med-slots { display: grid; gap: 12px; }
+.med-dose-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr) 40px; gap: 8px; align-items: end; }
+.med-remove { height: 46px; border-radius: 12px; font-size: 24px; color: var(--soft); }
+.med-dose-row:only-child { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.med-dose-row:only-child .med-remove { display: none; }
+
+.med-card {
+  margin: 0 0 12px;
+  padding: 0 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.med-history { padding: 0 14px; }
+.med-hist-head, .med-year-controls, .med-key { display: flex; align-items: center; }
+.med-hist-head { justify-content: space-between; gap: 8px; border-top: 1px solid var(--line); padding-top: 8px; font-size: 13px; }
+.med-year-controls button, .med-year-controls select {
+  color: var(--ink); background: transparent; border: 0; font: inherit;
+}
+.med-year-controls button { width: 32px; min-height: 36px; font-size: 20px; }
+.med-year-controls select { min-height: 36px; }
+.med-year-controls option { background: var(--surface); }
+.med-cal-wrap { display: flex; gap: 5px; --cell: 12px; --gap: 3px; }
+.med-cal-scroll { flex: 1; min-width: 0; overflow-x: auto; padding-bottom: 4px; }
+.med-cal, .med-week-labels { display: grid; gap: var(--gap); }
+.med-cal { grid-auto-columns: var(--cell); grid-template-rows: 15px repeat(7,var(--cell)); width: max-content; padding-right: 2px; }
+.med-week-labels { grid-template-rows: repeat(7,var(--cell)); padding-top: 18px; }
+.med-week-labels span, .med-month { font-size: 10px; line-height: 12px; color: var(--soft); }
+.med-month { width: max-content; }
+.med-cell { display: block; border: 0; padding: 0; border-radius: 2px; background: #e0e5ea; }
+[data-theme=night] .med-cell.level-0 { background: #38444c; }
+.med-cell.level-1 { background: #a6cefa; }
+.med-cell.level-2 { background: #6ba9ef; }
+.med-cell.level-3 { background: #377dd2; }
+.med-cell.level-4 { background: #1854a1; }
+.med-key { justify-content: flex-end; gap: 3px; color: var(--soft); font-size: 10px; margin-top: 6px; }
+.med-key i { width: 9px; height: 9px; }
+
+.event .eventicon.evt-medicine{width:25px;height:25px;border-radius:9px;margin-inline:4.5px}.event .evt-medicine svg{width:13px;height:13px}.event.attached-dose{min-height:46px;padding-block:7px}.attached-dose .eventtext strong{font-size:14px}
+
+.eventtext .jar-count,.med-dose-detail .jar-count{color:var(--green);font-size:12px;font-weight:600;margin-top:4px}

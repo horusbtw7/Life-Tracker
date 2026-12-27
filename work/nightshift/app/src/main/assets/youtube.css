@@ -1,0 +1,46 @@
+.yt-list { display:grid; gap:10px; }
+.yt-card { border:1px solid var(--line); border-radius:16px; background:var(--surface); padding:12px; display:grid; gap:10px; font-variant-numeric:tabular-nums; }
+.yt-card-head { display:flex; align-items:center; gap:10px; width:100%; text-align:left; padding:0; }
+.yt-avatar { width:38px; height:38px; border-radius:50%; background:var(--pale); color:var(--green); display:grid; place-items:center; font-weight:750; font-size:16px; flex:none; }
+.yt-id { min-width:0; flex:1; }
+.yt-id strong { display:block; font-size:15px; font-weight:670; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.yt-id small { display:block; font-size:11px; color:var(--soft); margin-top:2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.yt-err { color:#9c432e; font-size:12px; line-height:1.35; }
+[data-theme=night] .yt-err { color:#ffb39d; }
+.yt-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; text-align:center; }
+.yt-stats > div { background:var(--paper); border-radius:11px; padding:8px 4px; display:grid; gap:2px; }
+.yt-stats small { font-size:10px; color:var(--soft); font-weight:600; }
+.yt-stats strong { font-size:15px; font-weight:700; overflow-wrap:anywhere; }
+.yt-delta { font-size:11px; font-weight:650; }
+.yt-up { color:#167a44; }
+.yt-down { color:#b43025; }
+.yt-flat { color:var(--soft); }
+[data-theme=night] .yt-up { color:#6ee7a0; }
+[data-theme=night] .yt-down { color:#ff8a80; }
+.yt-spark-wrap { background:var(--paper); border-radius:10px; padding:4px 6px; }
+.yt-spark { width:100%; height:36px; display:block; }
+.yt-spark-lg .yt-spark { height:64px; }
+.yt-detail { display:grid; gap:12px; font-variant-numeric:tabular-nums; }
+.yt-detail h3 { font-size:15px; margin-top:2px; }
+.yt-grid-changes { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--surface); }
+.yt-change-row { display:grid; grid-template-columns:1.1fr 1fr 1fr 1fr; align-items:center; text-align:center; padding:8px 10px; font-size:12px; border-top:1px solid var(--line); }
+.yt-change-head { display:grid; grid-template-columns:1.1fr 1fr 1fr 1fr; text-align:center; padding:7px 10px; font-size:11px; font-weight:650; color:var(--soft); background:var(--paper); }
+.yt-change-row span:first-child, .yt-change-head span:first-child { text-align:left; }
+.yt-hist { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--surface); }
+.yt-hist-row { display:grid; grid-template-columns:1.15fr 1fr 1fr; gap:4px; align-items:center; padding:7px 10px; font-size:11.5px; border-top:1px solid var(--line); }
+.yt-hist-head { border-top:0; font-weight:650; color:var(--soft); background:var(--paper); font-size:11px; }
+.yt-detail .danger { width:100%; margin-top:4px; }
+
+/* Reorder bottom bar sheet */
+.nav-reorder-list { display:grid; gap:7px; }
+.nav-reorder-row { display:flex; align-items:center; gap:6px; padding:3px 6px; border:1px solid var(--line); border-radius:13px; background:var(--surface); transition:box-shadow .12s,transform .12s; }
+.nav-reorder-row.dragging { position:relative; z-index:4; box-shadow:0 8px 24px rgba(0,0,0,.22); border-color:var(--green); opacity:.95; }
+.nav-drag-handle { touch-action:none; cursor:grab; display:grid; place-items:center; width:34px; height:36px; border-radius:9px; color:var(--soft); background:var(--paper); flex:none; font-size:16px; user-select:none; -webkit-user-select:none; }
+.nav-drag-handle:active { cursor:grabbing; color:var(--green); }
+.nav-reorder-label { gap:6px; flex:1; min-width:0; padding:0; }
+.nav-reorder-label span { flex:1; overflow-wrap:anywhere; }
+.nav-reorder-label input:disabled,[data-nav-show]:disabled { opacity:.55; }
+@media(max-width:380px){.nav-reorder-label svg{display:none}}
+.nav-reorder-btns { display:flex; gap:4px; flex:none; }
+.nav-reorder-btns button { width:40px; height:44px; display:grid; place-items:center; border-radius:9px; background:var(--paper); color:var(--ink); font-size:16px; font-weight:700; }
+.nav-reorder-btns button:disabled { opacity:.35; }

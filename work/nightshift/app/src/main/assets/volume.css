@@ -1,0 +1,5 @@
+.volume-field .volume-label { display:flex; align-items:center; justify-content:space-between; }
+.volume-field output { color:var(--green); font-variant-numeric:tabular-nums; font-weight:650; }
+.volume-field input[type=range] { width:100%; min-height:42px; margin:0; accent-color:var(--green); }
+.navinside { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.evt-medicine { background:#f2e6f0; color:#754e75; }

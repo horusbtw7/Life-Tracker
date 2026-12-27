@@ -1,0 +1,10 @@
+const get = selector => document.querySelector(selector);
+const due = new Date(Number(new Date())+90000);
+due.setSeconds(0,0);
+const date = [due.getFullYear(),due.getMonth()+1,due.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
+const time = [due.getHours(),due.getMinutes()].map(n=>String(n).padStart(2,'0')).join(':');
+const state = Planner.initial();
+state.sleepOverrides[date]={bed:'00:00',wake:time,wakeAlarm:true};
+const rules=Planner.rules(state);
+if(!Phone.save(JSON.stringify(state),JSON.stringify(rules)))throw Error('Save failed');
+return 'PASS schedule '+date+' '+time+' '+due.getTime();
